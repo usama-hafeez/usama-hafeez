@@ -21,7 +21,7 @@ When I’m not coding, you’ll probably find me thinking about ways to make my 
 
 --- 
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black)](https://github.com/usama-hafeez) [![Portfolio](https://img.shields.io/badge/Portfolio-Check_it_out-green)](https://usamahafeez.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black)](https://github.com/usama-hafeez) [![Portfolio](https://img.shields.io/badge/Portfolio-Check_it_out-green)](https://usamahafeez.dev/)
 
 ---
 
